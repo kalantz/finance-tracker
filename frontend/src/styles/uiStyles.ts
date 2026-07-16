@@ -83,6 +83,13 @@ export const table = {
         overflow: 'hidden',
         textOverflow: 'ellipsis',
     } as React.CSSProperties,
+
+    cellWrap: {
+        padding: '10px 12px',
+        borderBottom: '1px solid #f0f0f0',
+        whiteSpace: 'normal',
+        wordBreak: 'break-word',
+    } as React.CSSProperties,
 }
 
 export const nav = {
@@ -112,5 +119,46 @@ export const nav = {
         borderRadius: 8,
         background: '#111827',
         cursor: 'pointer',
+    } as React.CSSProperties,
+}
+
+export const actions = {
+    cell: {
+        padding: '10px 12px',
+        borderBottom: '1px solid #f0f0f0',
+        whiteSpace: 'nowrap',
+    } as React.CSSProperties,
+
+    button: {
+        padding: '6px 12px',
+        margin: 6,
+        border: '1px solid #d1d5db',
+        background: '#fff',
+        cursor: 'pointer',
+        fontSize: 13,
+    } as React.CSSProperties,
+
+    deleteButton: {
+        padding: '4px 10px',
+        border: '1px solid #d1d5db',
+        borderRadius: 6,
+        background: '#fff',
+        color: '#b91c1c',
+        cursor: 'pointer',
+        fontSize: 13,
+    } as React.CSSProperties,
+
+    headerCell: {
+        textAlign: 'left',
+        padding: '10px 12px',
+        borderBottom: '1px solid #ddd',
+    } as React.CSSProperties,
+
+    editInput: {
+        width: '100%',
+        padding: '6px 8px',
+        border: '1px solid #d1d5db',
+        borderRadius: 6,
+        fontSize: 14,
     } as React.CSSProperties,
 }

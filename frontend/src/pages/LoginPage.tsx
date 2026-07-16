@@ -51,7 +51,7 @@ export default function LoginPage() {
             <section
                 style={{ ...ui.card, padding: 20}}
             >
-                <h1 style={{ marginTop: 0 }}>Finance Tracker Login</h1>
+                <h1 style={{ color: '#111827'}}>Finance Tracker Login</h1>
                 <form onSubmit={onSubmit} style={{ ...ui.form.grid, gap: 12 }}>
                 <input
                     type="email"

@@ -9,6 +9,7 @@ class Debt(Base):
 
     id = Column(Integer, primary_key=True, index=True)
     creditor_name = Column(String, nullable=False)
+    description = Column(String, nullable=True)
     total_amount = Column(Float, nullable=False)
     remaining_amount = Column(Float, nullable=False)
     minimum_payment = Column(Float, nullable=True)
