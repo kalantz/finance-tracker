@@ -90,7 +90,3 @@ ACCESS_TOKEN_EXPIRE_MINUTES=30
 - [ ] Dashboard charts/visualizations for spending trends
 - [ ] Expanded debt payoff projections
 - [ ] Recurring transaction support
-
-## License
-
-MIT
