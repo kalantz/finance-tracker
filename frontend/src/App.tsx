@@ -2,9 +2,13 @@ import { useEffect } from 'react'
 import { Navigate, Route, Routes, useNavigate } from 'react-router-dom'
 import type { ReactNode } from 'react'
 import LoginPage from './pages/LoginPage'
+import RegisterPage from './pages/RegisterPage'
+import AccountPage from './pages/AccountPage'
 import DashboardPage from './pages/DashboardPage'
 import TransactionsPage from './pages/TransactionsPage'
 import DebtsPage from './pages/DebtsPage'
+import BudgetsPage from './pages/BudgetsPage'
+import SavingsPage from './pages/SavingsPage'
 import { getToken } from './auth/token'
 import { onUnauthorized } from './auth/authEvents'
 import NavBar from './components/NavBar'
@@ -35,6 +39,15 @@ function App() {
   return (
     <Routes>
       <Route path="/login" element={<LoginPage />} />
+      <Route path="/register" element={<RegisterPage />} />
+      <Route
+        path="/account"
+        element={
+          <ProtectedRoute>
+            <AccountPage />
+          </ProtectedRoute>
+        }
+      />
       <Route
         path="/dashboard"
         element={
@@ -59,6 +72,25 @@ function App() {
           </ProtectedRoute>
         }
       />
+
+      <Route
+        path="/budgets"
+        element={
+          <ProtectedRoute>
+            <BudgetsPage />
+          </ProtectedRoute>
+        }
+      />
+
+      <Route
+        path="/savings"
+        element={
+          <ProtectedRoute>
+            <SavingsPage />
+          </ProtectedRoute>
+        }
+      />
+
       <Route path="*" element={<Navigate to="/login" replace />} />
     </Routes>
   )

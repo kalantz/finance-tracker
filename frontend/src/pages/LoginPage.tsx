@@ -1,6 +1,6 @@
 import { useState } from "react"
 import type { FormEvent } from "react"
-import { useNavigate } from "react-router-dom"
+import { Link, useNavigate } from "react-router-dom"
 import axios from "axios"
 import api from "../api/client"
 import { setToken } from "../auth/token"
@@ -74,6 +74,9 @@ export default function LoginPage() {
                 </button>
                 </form>
                 {error ? <p style={{ color: 'crimson', marginBottom: 0 }}>{error}</p> : null}
+                <p style={{ marginBottom: 0 }}>
+                    Don't have an account? <Link to="/register" style={{ color: '#2563eb'}}>Register</Link>
+                </p>
             </section>
         </main>
     )
